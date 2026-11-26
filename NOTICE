@@ -1,0 +1,11 @@
+WashingtonYangOddRobin (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (WashingtonYang/, WashingtonYangOddRobin.lean, check.py, AxiomAudit.lean,
+controls/) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Robin1984/ is a subset of kimihiro64/Robin1984 (Apache-2.0, LICENSE.Robin1984) and PrimeNumberTheoremAnd/ is a subset
+of PrimeNumberTheoremAnd by its contributors (Apache-2.0, LICENSE.PrimeNumberTheoremAnd), both as ported to Lean
+v4.35.0 / Mathlib 56a005855ea1. They are not relicensed.
+
+Mathlib, LeanCert, LeanArchitect and the Lean toolchain packages are fetched at build time and are not included.

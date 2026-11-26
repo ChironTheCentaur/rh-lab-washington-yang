@@ -1,0 +1,20 @@
+import WashingtonYangOddRobin
+
+#print axioms WashingtonYang.c0_eq
+#print axioms WashingtonYang.c0_odd
+#print axioms WashingtonYang.statementWeak_of_statement
+#print axioms WashingtonYang.c0_dvd_lcmUpto_125
+#print axioms WashingtonYang.lcmUpto_dvd_lcmUpto
+#print axioms WashingtonYang.sigma_two_pow_lt
+#print axioms WashingtonYang.nativeRobin_of_oddPart
+#print axioms WashingtonYang.riemannHypothesis_of_statementWeak
+#print axioms WashingtonYang.riemannHypothesis_of_statement
+#print axioms WashingtonYang.mertens_summand_two
+#print axioms WashingtonYang.mertens_summand_sum_lower_of_two_notMem
+#print axioms WashingtonYang.two_notMem_support_of_odd
+#print axioms WashingtonYang.log_abundancy_le_actual_proxy_odd
+#print axioms WashingtonYang.proxy_plus_cost_two_le
+#print axioms WashingtonYang.complete_exponent_proxy_bound_two_absent
+#print axioms WashingtonYang.log_abundancy_le_complete_prime_cost_odd
+#print axioms WashingtonYang.mertensScalar_add_two_slot_lt
+#print axioms WashingtonYang.oddIneq_of_RH_large_log
