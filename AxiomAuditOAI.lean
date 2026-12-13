@@ -1,0 +1,4 @@
+import WashingtonYangOAI
+
+#print axioms OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis
+#print axioms WashingtonYang.oddIneq_large_log_via_oai_rh
